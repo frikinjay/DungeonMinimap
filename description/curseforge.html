@@ -1,0 +1,29 @@
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMinimap/main/description/turn.webp" alt="Turning on the spot by a riverbank. The minimap in the top right keeps north up while the player arrow turns, and zooms in with = and back out with -. Animals and monsters nearby show as their faces." width="836" style="border-radius:3px;"></div>
+<p>Dungeon Minimap is a minimap in a notched frame, with the biome or the quest you're tracking written under it. It runs on the client; a server with it installed can decide what players are allowed to see.</p>
+<p>It needs <a href="https://github.com/frikinjay/dungeonconfig">Dungeon Config</a>, which provides the settings screen.</p>
+<p style="text-align:center;"><a href="https://github.com/frikinjay/DungeonMinimap/blob/main/DOCUMENTATION.md" style="color:#5FB8AE; font-weight:700; text-decoration:none;">Documentation</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonMap" style="color:#5FB8AE; font-weight:700; text-decoration:none;">Dungeon&nbsp;Map</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonParty" style="color:#5FB8AE; font-weight:700; text-decoration:none;">Dungeon&nbsp;Party</a> &nbsp;·&nbsp; <a href="https://github.com/frikinjay/DungeonClaims" style="color:#5FB8AE; font-weight:700; text-decoration:none;">Dungeon&nbsp;Claims</a></p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#5FB8AE;">Looks</h2>
+<p>The default is a parchment look that matches Dungeon Map. There's also an outline look, light lines on dark glass, and a true-colour look. The frame can be square or round.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMinimap/main/description/styles.png" alt="The minimap in four looks, side by side: the default Dungeons parchment, the dark outline glass, true colour, and the round shape." width="546" style="border-radius:3px;"></div>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#5FB8AE;">Layout</h2>
+<p>The layout editor moves the minimap to any spot on the screen and resizes it with the scroll wheel. Shape, rotation and style are one click each, and Reset puts it back in the corner.</p>
+<div style="text-align:center;"><img src="https://raw.githubusercontent.com/frikinjay/DungeonMinimap/main/description/layout.gif" alt="The layout editor: the minimap is dragged from the top right to the top left, scrolled bigger, switched to a round shape, put back with Reset, switched back to square, and Done closes the editor." width="836" style="border-radius:3px;"></div>
+<p>It stays out of the way: it hides while inventories and other screens are open (chat excepted), moves status effect icons below itself, and sits under boss bars.</p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#5FB8AE;">What it shows</h2>
+<ul>
+<li>Nearby mobs as their faces, darker when they're below you and fainter when they're above, so a cave spider doesn't look like one on the surface.</li>
+<li>Other players, as heads or dots.</li>
+<li>Waypoints: Dungeon Map's when it's installed, its own otherwise. Far ones slide to the edge and point the way.</li>
+<li>Party members and the party home from Dungeon Party, quest objectives from Trailmark, and claimed land from Dungeon Claims and Open Parties and Claims.</li>
+<li>Light levels and slime chunks, the same way Dungeon Map marks them.</li>
+<li>Under the frame: biome or quest title, coordinates, and optionally facing, time, light, chunk and frame rate.</li>
+</ul>
+<p>The map is drawn into one wrap-around texture, and only chunks that change are uploaded, so walking around costs very little. Zoom is smooth (<code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">=</code> and <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">-</code>), and the map can keep north up or turn with you. Cave mode switches on underground and always in the Nether.</p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#5FB8AE;">Server rules</h2>
+<p>A server with Dungeon Minimap decides whether players may see caves, players, mobs, dropped items and coordinates. Coordinates can also hide when the server reduces debug info.</p>
+<h2 style="color:#EFE6D2; font-size:24px; font-weight:700; line-height:1.25; border-color:#5FB8AE;">Getting started</h2>
+<ol>
+<li>Install Dungeon Minimap and Dungeon Config.</li>
+<li>The minimap shows in the top right. Use <code style="color:#EFE6D2; background-color:#2E2820; border-radius:3px;">/dminimap layout</code> (or bind the layout key in Controls) to move it.</li>
+<li>The <a href="https://github.com/frikinjay/DungeonMinimap/blob/main/DOCUMENTATION.md">documentation</a> lists every key, command and setting.</li>
+</ol>
